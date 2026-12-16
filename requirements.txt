@@ -1,0 +1,10 @@
+# Identified by static inspection. Historical versions were not verified.
+ipython
+joblib
+kagglehub
+matplotlib
+numpy
+optuna
+pandas
+scikit-learn
+torch
